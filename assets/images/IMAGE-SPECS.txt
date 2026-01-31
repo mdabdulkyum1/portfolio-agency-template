@@ -1,0 +1,28 @@
+================================================================================
+  HERO / BANNER IMAGE — RECOMMENDED DIMENSIONS
+================================================================================
+
+  Use these dimensions for your ORIGINAL image (before uploading).
+
+  RECOMMENDED (best balance: sharp + fast load):
+  -----------------------------------------------
+  Width:  800 px
+  Height: 1200 px
+  Ratio:  2 : 3 (portrait)
+
+  File: Save as banner.png or banner.jpg and replace assets/images/banner.png
+
+
+  ALTERNATIVES:
+  -------------
+  • 640 × 960 px   — Smaller file, still sharp on most screens (2:3 portrait)
+  • 1024 × 1536 px — Maximum sharpness; larger file (2:3 portrait)
+
+
+  RULES:
+  ------
+  • Keep portrait ratio (height > width). 2:3 is ideal (e.g. 800×1200).
+  • Use JPG for photos (smaller size); use PNG if you need transparency.
+  • Max file size: aim under 300–500 KB for fast loading (compress if needed).
+
+================================================================================

@@ -1,15 +1,16 @@
 MD Abdul Kyum – Portfolio (Full Stack Developer)
 ===============================================
 
-This is a static portfolio website template customized for:
-MD Abdul Kyum (Full Stack Developer)
+This is a static portfolio website template. The demo uses sample content
+(author's info). Replace name, email, phone, projects, and images with your
+own before publishing your site.
 
 
 Overview
 --------
 This is a modern, responsive, multi-page portfolio website built with:
 - HTML5
-- Tailwind CSS (CDN)
+- Tailwind CSS (local build; no CDN)
 - Vanilla JavaScript
 
 Pages included:
@@ -27,7 +28,8 @@ Assets included:
 
 Getting Started (Local)
 -----------------------
-This is a static HTML template. No build step is required.
+This is a static HTML template. The pre-built CSS (assets/css/tailwind.css)
+is included, so no build step is required to run the site.
 
 Option A (recommended):
 - Use any local web server (VS Code Live Server, etc.)
@@ -35,6 +37,9 @@ Option A (recommended):
 Option B:
 - Open index.html in your browser
   (Some browsers may restrict certain features when opened as file://. A local server is better.)
+
+To rebuild Tailwind CSS (e.g. after editing tailwind.config.js or HTML):
+- Run: npm install then npm run build
 
 
 Customization

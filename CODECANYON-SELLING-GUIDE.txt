@@ -1,0 +1,151 @@
+================================================================================
+  PORTFOLIO TEMPLATE: YOUR INFO vs BUYERS — AND HOW TO SELL ON CODECANYON
+================================================================================
+
+1. CLEAR THE CONFUSION
+----------------------
+
+  • This project can be TWO things at once:
+
+    A) YOUR PERSONAL PORTFOLIO
+       You use it as YOUR site: your name (MD Abdul Kyum), your email, phone,
+       projects (Xynexa, EduProSphere), experience (SM Technology). You host
+       it on your domain (e.g. mdabdulkyum.com) for clients/employers.
+       → Your info here is CORRECT and good.
+
+    B) A CODECANYON PRODUCT (TEMPLATE)
+       Other people BUY this template. They get the same HTML/CSS/JS files.
+       They replace YOUR demo content with THEIR name, their projects, their
+       contact. So they use it for THEIR portfolio or their client's site.
+       → Your info in the template is "demo/sample content" that shows buyers
+         what a finished portfolio looks like. This is normal and expected.
+
+  • So: YES, it is right to use your info in this project.
+    - For you: it's your real portfolio.
+    - For CodeCanyon: it's strong demo content. Buyers will replace it with
+      their own (name, email, projects, images) as the docs say.
+
+
+2. WHAT BUYERS GET
+------------------
+
+  • Buyers download a ZIP with:
+    - All HTML, CSS, JS, images, docs.
+    - They open the files, replace:
+      - Your name → their name
+      - Your email/phone → their email/phone
+      - Your projects (Xynexa, EduProSphere, etc.) → their projects
+      - Placeholder images → their screenshots/photos
+    - They do NOT get your personal Gmail or phone in a "live" way — it's
+      just text in the files they edit. So no privacy issue.
+
+  • You must make this clear in the docs: "Replace demo content (name, email,
+    projects, images) with your own."
+
+
+3. IS IT "YOUR ORIGINAL" PORTFOLIO?
+----------------------------------
+
+  • Yes. You own the design and structure. You can:
+    - Sell it on CodeCanyon as a template (others customize it).
+    - Use the same project as your own portfolio site (with your info).
+  • One codebase, two uses. That's normal for template authors.
+
+
+4. HOW TO MAKE IT SELLABLE — WHAT TO DO NEXT
+-------------------------------------------
+
+  STEP 1 — CONTENT & DOCS (you're almost there)
+  • Keep your info as demo content (recommended).
+  • In README.txt or documentation.html add one clear line:
+    "The demo uses sample content. Replace name, email, phone, projects, and
+     images with your own before publishing your site."
+  • Ensure all "(update)" links (LinkedIn, GitHub, Portfolio) are either:
+    - Replaced with your real links, or
+    - Clearly labeled in docs as "Replace with your LinkedIn/GitHub URL".
+
+  STEP 2 — PREPARE THE ZIP FOR CODECANYON
+  • Include:
+    - All .html (index, about, services, portfolio, contact)
+    - assets/ (css/style.css, css/tailwind.css, js/main.js, images/*)
+    - docs/documentation.html
+    - src/tailwind.css, tailwind.config.js, postcss.config.js
+    - package.json, package-lock.json
+    - README.txt, CHANGELOG.txt, CREDITS.txt
+  • Exclude (do not put in the ZIP):
+    - node_modules/
+    - .git/ (optional; many authors exclude it)
+  • In README, tell buyers: "To rebuild CSS: npm install then npm run build."
+
+  STEP 3 — ENVATO / CODECANYON ACCOUNT
+  • Go to: codecanyon.net
+  • Sign up / log in. Become an "Author" (submit item).
+  • Complete Envato's requirements (e.g. tax form, identity if asked).
+  • Choose category: e.g. "Site Templates" → "Portfolio" or "Creative".
+
+  STEP 4 — UPLOAD THE ITEM
+  • Create new item: "HTML" or "Site Template".
+  • Upload your ZIP (without node_modules).
+  • Add:
+    - Title (e.g. "NovaPro – Portfolio & Agency HTML Template")
+    - Short description (what it is, who it's for)
+    - Full description (features, pages, tech: Tailwind, dark mode, etc.)
+    - 3–5 preview images (screenshots of desktop/mobile, different pages)
+    - Tags: portfolio, html template, tailwind, agency, responsive, dark mode
+  • Set price (see section 5 below).
+  • Submit for review. Envato will check quality; approval can take days.
+
+  STEP 5 — AFTER APPROVAL
+  • Item goes live. Buyers can purchase and download.
+  • You get paid (Envato takes a share; you get the rest).
+  • Support: reply to buyer questions in the comments (e.g. "How do I change
+    the contact email?" → "Edit contact.html and replace the demo email.").
+
+
+5. HOW TO SET THE PRICE
+-----------------------
+
+  • CodeCanyon has min/max price limits per category. For HTML/Site Templates
+    you can usually set between about $9 and $50+ (exact range check on Envato).
+
+  • Typical ranges for a template like yours (5 pages, Tailwind, dark mode,
+    responsive, no backend):
+    - $12–$19  — "budget" end, good for first item or to get sales.
+    - $19–$29  — common for solid portfolio templates.
+    - $29–$39  — if you add more pages, components, or premium support.
+
+  • Practical suggestion:
+    - Start at $19 or $22. If it sells well, you can raise later.
+    - Avoid going too low ($9) unless you want volume over profit per sale.
+
+  • Buyers pay once; they get lifetime use and updates you publish. You can
+    raise price slightly when you add big updates (e.g. new pages, components).
+
+
+6. SHORT ACTION PLAN (CHECKLIST)
+--------------------------------
+
+  [ ] Add one sentence in README: "Replace demo content with your own."
+  [ ] Replace or document "(update)" links (LinkedIn, GitHub, Portfolio).
+  [ ] Create ZIP: all files except node_modules and .git.
+  [ ] Take 3–5 screenshots (home, about, portfolio, contact, mobile).
+  [ ] Envato account + author signup + tax/ID if required.
+  [ ] Submit item: title, description, images, tags, price (e.g. $19).
+  [ ] After approval: share link, answer buyer questions.
+
+  Optional: Use this same project as YOUR live portfolio (your domain, your
+  info). No conflict with selling the template — buyers get the template
+  and put their own info in it.
+
+
+7. SUMMARY
+----------
+
+  • Your info (MD Abdul Kyum, email, phone, projects) in the template is
+    correct: it's your portfolio AND the demo for buyers.
+  • Buyers replace that with their own content; your docs should say so.
+  • To sell: prep ZIP → Envato author → upload item → set price (~$19–$29)
+    → submit → support buyers after approval.
+  • Price suggestion: start around $19–$22 for this type of template.
+
+================================================================================

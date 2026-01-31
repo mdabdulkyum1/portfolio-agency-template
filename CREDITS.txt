@@ -1,0 +1,16 @@
+Credits – MD Abdul Kyum Portfolio
+================================
+
+Framework / Libraries
+---------------------
+- Tailwind CSS (CDN)
+
+Fonts
+-----
+- Inter (Google Fonts)
+
+Images
+------
+- The template includes original SVG placeholder images in assets/images/.
+  Replace them with your own licensed images before publishing a real website.
+

@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Accidental nested folder (if any)
+portfolio-agency-template/
+
+# Build output (optional: uncomment if you want to rebuild on deploy)
+# assets/css/tailwind.css
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local

@@ -1,0 +1,13 @@
+Changelog – MD Abdul Kyum Portfolio
+==================================
+
+Version 1.0.0
+-------------
+- Initial release
+- Premium header/footer across all pages
+- Dark mode toggle with saved preference
+- Smooth reveal animations (IntersectionObserver)
+- Custom cursor (desktop only; disabled on touch and reduced motion)
+- Safe SVG placeholder images included
+- Documentation + README added
+

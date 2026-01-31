@@ -1,0 +1,42 @@
+portfolio-agency-template/
+|
+├── index.html
+├── about.html
+├── services.html
+├── portfolio.html
+├── contact.html
+|
+├── README.txt
+├── CHANGELOG.txt
+├── CREDITS.txt
+|
+├── package.json
+├── package-lock.json
+├── tailwind.config.js
+├── postcss.config.js
+|
+├── src/
+|   └── tailwind.css          ← Tailwind source (base/components/utilities)
+|
+├── assets/
+|   ├── css/
+|   |   └── style.css         ← Custom CSS (cursor, reveal animations)
+|   │   (tailwind.css = build output, not yet generated)
+|   ├── js/
+|   |   └── main.js
+|   └── images/
+|       ├── favicon.svg
+|       ├── hero.svg
+|       ├── project-1.svg
+|       ├── project-2.svg
+|       └── project-3.svg
+|
+├── docs/
+|   └── documentation.html
+|
+└── node_modules/             ← Dependencies (tailwindcss, postcss, autoprefixer, etc.)
+
+Current state:
+- HTML files still use Tailwind CDN + Google Fonts (not offline).
+- assets/css/tailwind.css is missing (needs: npm run build or postcss build).
+- No .gitignore or git repo yet.

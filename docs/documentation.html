@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documentation – MD Abdul Kyum</title>
+    <meta name="description" content="MD Abdul Kyum portfolio documentation" />
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/tailwind.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+
+    <script>
+      (() => {
+        try {
+          const t = localStorage.getItem("np-theme");
+          if (t === "dark") document.documentElement.classList.add("dark");
+        } catch (_) {}
+      })();
+    </script>
+
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+
+  <body class="font-inter antialiased bg-white text-gray-800 dark:bg-slate-900 dark:text-gray-200">
+    <header
+      class="fixed top-0 w-full z-50 bg-white/75 dark:bg-slate-900/70 backdrop-blur border-b border-black/5 dark:border-white/10"
+      data-site-header
+    >
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+        <a href="../index.html" class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-600 to-emerald-500"></span>
+          <span class="text-lg font-bold tracking-tight">MD Abdul Kyum</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="../index.html" class="hover:text-indigo-600 transition-colors">Preview</a>
+          <a href="../about.html" class="hover:text-indigo-600 transition-colors">About</a>
+          <a href="../services.html" class="hover:text-indigo-600 transition-colors">Services</a>
+          <a href="../portfolio.html" class="hover:text-indigo-600 transition-colors">Portfolio</a>
+          <a href="../contact.html" class="hover:text-indigo-600 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            class="inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm border border-black/10 dark:border-white/15 hover:border-indigo-400/50 dark:hover:border-indigo-400/50 transition-colors"
+            data-theme-toggle
+          >
+            <span data-theme-icon aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-28 pb-20">
+      <div class="max-w-5xl mx-auto px-4">
+        <div data-reveal>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Documentation</p>
+          <h1 class="mt-3 text-4xl md:text-5xl font-bold tracking-tight">MD Abdul Kyum</h1>
+          <p class="mt-5 text-gray-600 dark:text-gray-400 text-lg">
+            This documentation explains how to install, edit, and customize the template.
+          </p>
+        </div>
+
+        <div class="mt-10 grid md:grid-cols-[220px_1fr] gap-8 items-start">
+          <aside class="md:sticky md:top-28" data-reveal data-reveal-delay="100">
+            <div class="rounded-2xl border border-black/5 dark:border-white/10 bg-white/60 dark:bg-slate-900/50 p-4">
+              <p class="text-sm font-semibold mb-3">Contents</p>
+              <nav class="grid gap-2 text-sm">
+                <a class="hover:text-indigo-600" href="#files">Files & folders</a>
+                <a class="hover:text-indigo-600" href="#install">Installation</a>
+                <a class="hover:text-indigo-600" href="#edit">Editing content</a>
+                <a class="hover:text-indigo-600" href="#images">Replace images</a>
+                <a class="hover:text-indigo-600" href="#theme">Dark mode</a>
+                <a class="hover:text-indigo-600" href="#animations">Animations</a>
+                <a class="hover:text-indigo-600" href="#cursor">Custom cursor</a>
+                <a class="hover:text-indigo-600" href="#credits">Credits</a>
+                <a class="hover:text-indigo-600" href="#support">Support</a>
+              </nav>
+            </div>
+          </aside>
+
+          <section class="grid gap-10">
+            <section id="files" data-reveal>
+              <h2 class="text-2xl font-bold">Files & folders</h2>
+              <div class="mt-4 rounded-2xl border border-black/5 dark:border-white/10 bg-white/60 dark:bg-slate-900/50 p-5 text-sm">
+                <pre class="whitespace-pre-wrap leading-6">portfolio-agency-template/
+  index.html
+  about.html
+  services.html
+  portfolio.html
+  contact.html
+  assets/
+    css/style.css
+    js/main.js
+    images/
+      favicon.svg
+      hero.svg
+      project-1.svg
+      project-2.svg
+      project-3.svg
+  docs/
+    documentation.html
+  README.txt</pre>
+              </div>
+            </section>
+
+            <section id="install" data-reveal>
+              <h2 class="text-2xl font-bold">Installation</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                This is a static HTML website. No build tools are required.
+              </p>
+              <ul class="mt-3 space-y-2 text-gray-600 dark:text-gray-400">
+                <li>• Upload the template files to your hosting</li>
+                <li>• Or run a local server (recommended) to preview changes</li>
+              </ul>
+            </section>
+
+            <section id="edit" data-reveal>
+              <h2 class="text-2xl font-bold">Editing content</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                Open any <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">.html</code> page and edit the
+                text directly. Most styling is done via Tailwind utility classes.
+              </p>
+            </section>
+
+            <section id="images" data-reveal>
+              <h2 class="text-2xl font-bold">Replace images</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                The template ships with safe SVG placeholders in
+                <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">assets/images/</code>.
+                Replace them with your own images and update the <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">src</code>
+                attributes if you change filenames.
+              </p>
+              <div class="mt-4 rounded-2xl border border-black/5 dark:border-white/10 bg-white/60 dark:bg-slate-900/50 p-5 text-sm">
+                <p class="font-semibold">Used placeholders:</p>
+                <ul class="mt-2 space-y-1 text-gray-600 dark:text-gray-400">
+                  <li>• <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">assets/images/hero.svg</code></li>
+                  <li>• <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">assets/images/project-1.svg</code></li>
+                  <li>• <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">assets/images/project-2.svg</code></li>
+                  <li>• <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">assets/images/project-3.svg</code></li>
+                </ul>
+              </div>
+            </section>
+
+            <section id="theme" data-reveal>
+              <h2 class="text-2xl font-bold">Dark mode</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                Dark mode uses Tailwind’s <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">dark</code> class on
+                <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">&lt;html&gt;</code>. The toggle saves your preference in localStorage key:
+                <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">np-theme</code>.
+              </p>
+            </section>
+
+            <section id="animations" data-reveal>
+              <h2 class="text-2xl font-bold">Animations</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                Add <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">data-reveal</code> to any element to animate it on scroll.
+                Optional delay: <code class="px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">data-reveal-delay="120"</code>.
+              </p>
+            </section>
+
+            <section id="cursor" data-reveal>
+              <h2 class="text-2xl font-bold">Custom cursor</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                The custom cursor is enabled on desktop devices and automatically disabled on touch devices and when the user
+                has “reduced motion” enabled.
+              </p>
+            </section>
+
+            <section id="credits" data-reveal>
+              <h2 class="text-2xl font-bold">Credits</h2>
+              <ul class="mt-3 space-y-2 text-gray-600 dark:text-gray-400">
+                <li>• Tailwind CSS (CDN)</li>
+                <li>• Google Fonts: Inter</li>
+                <li>• Placeholder images: included SVG placeholders created for this template</li>
+              </ul>
+            </section>
+
+            <section id="support" data-reveal>
+              <h2 class="text-2xl font-bold">Support</h2>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                Add your support email here before uploading to CodeCanyon:
+                <br />
+                <span class="font-semibold text-gray-900 dark:text-white">kyummdabdul@gmail.com</span>
+              </p>
+            </section>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-10 border-t border-black/5 dark:border-white/10">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
+        <p class="text-sm text-gray-600 dark:text-gray-400">© 2026 MD Abdul Kyum. All rights reserved.</p>
+        <div class="flex items-center gap-5 text-sm">
+          <a href="../index.html" class="hover:text-indigo-600 transition-colors">Preview</a>
+          <a href="../contact.html" class="hover:text-indigo-600 transition-colors">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

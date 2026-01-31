@@ -1,0 +1,113 @@
+/* =========================================================
+   Portfolio – Custom CSS Enhancements
+   - Custom cursor (desktop only)
+   - Smooth reveal animations
+   - Small UI polish utilities
+   ========================================================= */
+
+:root {
+  --np-accent: #4f46e5; /* indigo-600 */
+  --np-accent-2: #22c55e; /* green-500 */
+  --np-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Better focus ring (works with Tailwind too) */
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--np-accent) 75%, transparent);
+  outline-offset: 3px;
+}
+
+/* Subtle selection */
+::selection {
+  background: color-mix(in srgb, var(--np-accent) 25%, transparent);
+}
+
+/* -------------------------
+   Scroll reveal animations
+   ------------------------- */
+[data-reveal] {
+  --np-reveal-delay: 0ms;
+}
+
+.np-reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 700ms var(--np-ease-out),
+    transform 700ms var(--np-ease-out);
+  transition-delay: var(--np-reveal-delay);
+  will-change: opacity, transform;
+}
+
+.np-reveal.np-reveal--visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .np-reveal {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* -------------------------
+   Custom cursor (desktop)
+   ------------------------- */
+.np-cursor,
+.np-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transform: translate3d(-9999px, -9999px, 0);
+  transition: opacity 200ms ease;
+}
+
+.np-cursor {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--np-accent) 55%, transparent);
+  background: color-mix(in srgb, var(--np-accent) 10%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.np-cursor-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--np-accent);
+  box-shadow:
+    0 0 0 6px color-mix(in srgb, var(--np-accent) 10%, transparent),
+    0 10px 25px color-mix(in srgb, #000 15%, transparent);
+}
+
+/* Visible after first movement */
+.np-cursor.is-visible,
+.np-cursor-dot.is-visible {
+  opacity: 1;
+}
+
+/* Hover / active states */
+.np-cursor.is-hover {
+  transform: translate3d(-9999px, -9999px, 0) scale(1.2);
+  border-color: color-mix(in srgb, var(--np-accent) 85%, transparent);
+  background: color-mix(in srgb, var(--np-accent) 18%, transparent);
+}
+
+.np-cursor.is-active {
+  transform: translate3d(-9999px, -9999px, 0) scale(0.92);
+}
+
+/* Never show on touch devices */
+@media (hover: none), (pointer: coarse) {
+  .np-cursor,
+  .np-cursor-dot {
+    display: none !important;
+  }
+}
+

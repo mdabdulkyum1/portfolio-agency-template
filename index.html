@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MD Abdul Kyum – Full Stack Developer</title>
+    <meta
+      name="description"
+      content="MD Abdul Kyum is a Full Stack Developer specializing in modern web apps with React/Next.js and Node/Nest.js."
+    />
+
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+
+    <!-- Local CSS (offline) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Prevent theme flash (set .dark early if saved) -->
+    <script>
+      (() => {
+        try {
+          const t = localStorage.getItem("np-theme");
+          if (t === "dark") document.documentElement.classList.add("dark");
+        } catch (_) {}
+      })();
+    </script>
+
+    <script src="assets/js/main.js" defer></script>
+  </head>
+
+  <body class="font-inter antialiased bg-white text-gray-800 dark:bg-slate-900 dark:text-gray-200">
+
+    <!-- ===== Navbar ===== -->
+    <header
+      class="fixed top-0 w-full z-50 bg-white/75 dark:bg-slate-900/70 backdrop-blur border-b border-black/5 dark:border-white/10"
+      data-site-header
+    >
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-600 to-emerald-500"></span>
+          <span class="text-lg font-bold tracking-tight">MD Abdul Kyum</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a data-nav-link href="index.html" class="hover:text-indigo-600 transition-colors">Home</a>
+          <a data-nav-link href="about.html" class="hover:text-indigo-600 transition-colors">About</a>
+          <a data-nav-link href="services.html" class="hover:text-indigo-600 transition-colors">Services</a>
+          <a data-nav-link href="portfolio.html" class="hover:text-indigo-600 transition-colors">Portfolio</a>
+          <a data-nav-link href="contact.html" class="hover:text-indigo-600 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a
+            href="contact.html"
+            class="hidden sm:inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors"
+            data-cursor-hover
+          >
+            Hire me
+          </a>
+
+          <button
+            type="button"
+            class="inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm border border-black/10 dark:border-white/15 hover:border-indigo-400/50 dark:hover:border-indigo-400/50 transition-colors"
+            data-theme-toggle
+          >
+            <span data-theme-icon aria-hidden="true">☾</span>
+          </button>
+
+          <button
+            type="button"
+            class="md:hidden inline-flex items-center justify-center rounded-xl px-3 py-2 text-sm border border-black/10 dark:border-white/15"
+            aria-label="Open menu"
+            aria-expanded="false"
+            data-nav-toggle
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div class="md:hidden hidden border-t border-black/5 dark:border-white/10" data-mobile-nav>
+        <div class="max-w-7xl mx-auto px-4 py-4 grid gap-3 text-sm">
+          <a data-nav-link href="index.html" class="py-2">Home</a>
+          <a data-nav-link href="about.html" class="py-2">About</a>
+          <a data-nav-link href="services.html" class="py-2">Services</a>
+          <a data-nav-link href="portfolio.html" class="py-2">Portfolio</a>
+          <a data-nav-link href="contact.html" class="py-2">Contact</a>
+          <a href="contact.html" class="mt-2 inline-flex justify-center rounded-xl px-4 py-3 font-semibold bg-indigo-600 text-white">
+            Hire me
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <main>
+      <section class="pt-32 pb-16 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+          <div data-reveal>
+            <p class="inline-flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              Full Stack Developer
+            </p>
+            <h2 class="mt-4 text-4xl md:text-5xl font-bold leading-tight tracking-tight">
+              Hi, I’m
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-emerald-500">
+                MD Abdul Kyum
+              </span>
+              — I build web products end‑to‑end.
+            </h2>
+            <p class="mt-6 text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
+              I specialize in modern frontends (React / Next.js) and scalable backends (Node.js / Nest.js),
+              with real-time features, secure auth, and production-ready architecture.
+            </p>
+            <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-gray-600 dark:text-gray-400">
+              <a class="hover:text-indigo-600 transition-colors" href="mailto:kyummdabdul@gmail.com" data-cursor-hover>
+                kyummdabdul@gmail.com
+              </a>
+              <span class="text-black/10 dark:text-white/15">|</span>
+              <a class="hover:text-indigo-600 transition-colors" href="tel:+8801754462008" data-cursor-hover>
+                +8801754-462-008
+              </a>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-3">
+              <a
+                href="contact.html"
+                class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors"
+                data-cursor-hover
+              >
+                Contact
+              </a>
+              <a
+                href="about.html"
+                class="inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold border border-black/10 dark:border-white/15 hover:border-indigo-400/50 dark:hover:border-indigo-400/50 transition-colors"
+                data-cursor-hover
+              >
+                About me
+              </a>
+            </div>
+
+            <div class="mt-10 grid grid-cols-3 gap-4 text-sm text-gray-600 dark:text-gray-400">
+              <div>
+                <p class="text-gray-900 dark:text-white font-semibold">Backend</p>
+                <p>Nest, Express</p>
+              </div>
+              <div>
+                <p class="text-gray-900 dark:text-white font-semibold">Frontend</p>
+                <p>React, Next</p>
+              </div>
+              <div>
+                <p class="text-gray-900 dark:text-white font-semibold">Database</p>
+                <p>Postgres, Mongo</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative" data-reveal data-reveal-delay="120">
+            <div class="absolute -inset-6 bg-gradient-to-r from-indigo-600/20 to-emerald-500/20 blur-3xl rounded-full"></div>
+            <img
+              src="assets/images/hero.svg"
+              alt="Developer hero placeholder"
+              class="relative w-full rounded-3xl shadow-soft border border-black/5 dark:border-white/10 bg-white/40 dark:bg-slate-900/40"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+    <!-- ===== Services ===== -->
+      <section class="py-20 bg-gray-50 dark:bg-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4">
+          <div class="text-center max-w-2xl mx-auto" data-reveal>
+            <h3 class="text-3xl md:text-4xl font-bold tracking-tight">What I can help you build</h3>
+            <p class="mt-4 text-gray-600 dark:text-gray-400">
+              Full-stack delivery: modern UI, robust APIs, real-time features, and production-ready deployments.
+            </p>
+          </div>
+
+          <div class="mt-12 grid md:grid-cols-3 gap-6">
+            <div class="p-7 bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-black/5 dark:border-white/10" data-reveal>
+              <div class="h-10 w-10 rounded-xl bg-indigo-600/10 text-indigo-600 flex items-center justify-center mb-4">
+                <span aria-hidden="true">⚡</span>
+              </div>
+              <h4 class="font-semibold text-xl">Web Apps</h4>
+              <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                React / Next.js apps with clean UI, great UX, and strong performance.
+              </p>
+            </div>
+
+            <div class="p-7 bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-black/5 dark:border-white/10" data-reveal data-reveal-delay="80">
+              <div class="h-10 w-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center mb-4">
+                <span aria-hidden="true">✦</span>
+              </div>
+              <h4 class="font-semibold text-xl">Backend & APIs</h4>
+              <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                Node.js / Nest.js services, Prisma, auth, payments, and scalable patterns.
+              </p>
+            </div>
+
+            <div class="p-7 bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-black/5 dark:border-white/10" data-reveal data-reveal-delay="160">
+              <div class="h-10 w-10 rounded-xl bg-violet-500/10 text-violet-500 flex items-center justify-center mb-4">
+                <span aria-hidden="true">⌁</span>
+              </div>
+              <h4 class="font-semibold text-xl">Real-time Systems</h4>
+              <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                WebSocket-based chat, notifications, live dashboards, and collaboration features.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Portfolio Preview ===== -->
+      <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6" data-reveal>
+            <div class="max-w-2xl">
+              <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Selected projects</h3>
+              <p class="mt-3 text-gray-600 dark:text-gray-400">
+                A quick snapshot of my recent work. More details on the portfolio page.
+              </p>
+            </div>
+            <a
+              href="portfolio.html"
+              class="inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold border border-black/10 dark:border-white/15 hover:border-indigo-400/50 dark:hover:border-indigo-400/50 transition-colors"
+              data-cursor-hover
+            >
+              View all
+            </a>
+          </div>
+
+          <div class="mt-10 grid md:grid-cols-3 gap-6">
+            <a href="portfolio.html" class="group block rounded-2xl overflow-hidden border border-black/5 dark:border-white/10 bg-white/60 dark:bg-slate-900/50" data-reveal>
+              <img src="assets/images/project-1.svg" alt="Project placeholder 1" class="w-full aspect-[4/3] object-cover" loading="lazy" />
+              <div class="p-5">
+                <p class="text-sm text-gray-600 dark:text-gray-400">Team Collaboration</p>
+                <h4 class="mt-1 font-semibold group-hover:text-indigo-600 transition-colors">Xynexa</h4>
+              </div>
+            </a>
+            <a href="portfolio.html" class="group block rounded-2xl overflow-hidden border border-black/5 dark:border-white/10 bg-white/60 dark:bg-slate-900/50" data-reveal data-reveal-delay="90">
+              <img src="assets/images/project-2.svg" alt="Project placeholder 2" class="w-full aspect-[4/3] object-cover" loading="lazy" />
+              <div class="p-5">
+                <p class="text-sm text-gray-600 dark:text-gray-400">Education Management</p>
+                <h4 class="mt-1 font-semibold group-hover:text-indigo-600 transition-colors">EduProSphere</h4>
+              </div>
+            </a>
+            <a href="portfolio.html" class="group block rounded-2xl overflow-hidden border border-black/5 dark:border-white/10 bg-white/60 dark:bg-slate-900/50" data-reveal data-reveal-delay="180">
+              <img src="assets/images/project-3.svg" alt="Project placeholder 3" class="w-full aspect-[4/3] object-cover" loading="lazy" />
+              <div class="p-5">
+                <p class="text-sm text-gray-600 dark:text-gray-400">Backend Engineering</p>
+                <h4 class="mt-1 font-semibold group-hover:text-indigo-600 transition-colors">SM Technology</h4>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="pb-20">
+        <div class="max-w-7xl mx-auto px-4">
+          <div class="rounded-3xl p-8 md:p-12 bg-gradient-to-br from-indigo-600 to-emerald-500 text-white overflow-hidden relative" data-reveal>
+            <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-white/15 blur-2xl"></div>
+            <div class="relative grid md:grid-cols-[1fr_auto] gap-8 items-center">
+              <div>
+                <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Have a project in mind?</h3>
+                <p class="mt-3 text-white/85 max-w-2xl">
+                  I’m available for full-stack development work—APIs, dashboards, real-time systems, and modern frontends.
+                </p>
+              </div>
+              <a
+                href="mailto:kyummdabdul@gmail.com"
+                class="inline-flex items-center justify-center rounded-2xl px-6 py-3 font-semibold bg-white text-slate-900 hover:bg-white/90 transition-colors"
+                data-cursor-hover
+              >
+                Email me
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="py-10 border-t border-black/5 dark:border-white/10">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
+        <p class="text-sm text-gray-600 dark:text-gray-400">© 2026 MD Abdul Kyum. All rights reserved.</p>
+        <div class="flex items-center gap-5 text-sm">
+          <a href="docs/documentation.html" class="hover:text-indigo-600 transition-colors">Documentation</a>
+          <a href="mailto:kyummdabdul@gmail.com" class="hover:text-indigo-600 transition-colors">kyummdabdul@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
